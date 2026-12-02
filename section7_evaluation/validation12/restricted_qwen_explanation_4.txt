@@ -1,0 +1,7 @@
+P(income >50K) is 32.21%, P(income <=50K) is 67.79%. The model predicts <=50K.  
+
+"hours-per-week" (8 hours) decreases P(>50K) by 18.8 percentage points.  
+"marital-status" (Married-civ-spouse) increases P(>50K) by 6.76 percentage points.  
+"education-num" (13) increases P(>50K) by 6.7 percentage points.  
+
+These three contributions explain the prediction, which may be wrong.

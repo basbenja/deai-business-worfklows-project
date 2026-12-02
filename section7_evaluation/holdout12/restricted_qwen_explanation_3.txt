@@ -1,0 +1,1 @@
+P(income >50K) is 15.99%, P(income <=50K) is 84.01%. The model predicts <=50K. "Farming-fishing" reduces P(>50K) by 19.78 percentage points. "Married-civ-spouse" increases P(>50K) by 6.11 percentage points. "Capital-gain" of 0 decreases P(>50K) by 3.81 percentage points. These three contributions explain the prediction, which may be wrong.

@@ -1,0 +1,1 @@
+P(income >50K) is 85.32%, P(income <=50K) is 14.68%. The three largest contributions are: education-num (+14.02 percentage points), occupation (+12.66 percentage points), and marital-status (+8.08 percentage points). These features increase the probability of earning >50K relative to the reference. This explains a model prediction, which may be wrong.

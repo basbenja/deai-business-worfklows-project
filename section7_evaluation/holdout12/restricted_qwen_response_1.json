@@ -1,0 +1,29 @@
+{
+  "id": "chatcmpl-2j9su98ej07csalnu6mtzv",
+  "object": "chat.completion",
+  "created": 1795708314,
+  "model": "qwen3-4b-instruct-2507-mlx",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "P(income >50K) is 1.87%, P(income <=50K) is 98.13%. The model predicts <=50K. Three features decrease P(income >50K) compared to the reference: \"marital-status\" being \"Separated\" reduces it by 8.66 percentage points, \"hours-per-week\" at 30 reduces it by 8.17 percentage points, and \"occupation\" as \"Craft-repair\" reduces it by 4.71 percentage points. All three contributions lower the probability of earning >50K, shifting the prediction toward <=50K. This explains a model prediction, which may be wrong.",
+        "reasoning_content": "",
+        "tool_calls": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 417,
+    "completion_tokens": 150,
+    "total_tokens": 567,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "stats": {},
+  "system_fingerprint": "qwen3-4b-instruct-2507-mlx"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "chatcmpl-m09qecqq4d7eums9w91d",
+  "object": "chat.completion",
+  "created": 1795707868,
+  "model": "qwen3-4b-instruct-2507-mlx",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "P(income >50K) is 32.21%, P(income <=50K) is 67.79%. The model predicts <=50K.  \n\n\"hours-per-week\" (8 hours) decreases P(>50K) by 18.8 percentage points.  \n\"marital-status\" (Married-civ-spouse) increases P(>50K) by 6.76 percentage points.  \n\"education-num\" (13) increases P(>50K) by 6.7 percentage points.  \n\nThese three contributions explain the prediction, which may be wrong.",
+        "reasoning_content": "",
+        "tool_calls": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 419,
+    "completion_tokens": 137,
+    "total_tokens": 556,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "stats": {},
+  "system_fingerprint": "qwen3-4b-instruct-2507-mlx"
+}

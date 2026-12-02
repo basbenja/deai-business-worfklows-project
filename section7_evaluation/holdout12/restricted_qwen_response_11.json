@@ -1,0 +1,29 @@
+{
+  "id": "chatcmpl-0d9qu5yl7drkjlmgrlhnr7l",
+  "object": "chat.completion",
+  "created": 1795708365,
+  "model": "qwen3-4b-instruct-2507-mlx",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "P(income >50K) is 98.97%, P(income <=50K) is 1.03%.  \n\"capital-loss\" adds 23.5 percentage points, increasing P(>50K).  \n\"education-num\" adds 14.96 percentage points, increasing P(>50K).  \n\"marital-status\" adds 9.23 percentage points, increasing P(>50K).  \nAll three contributions boost the prediction of >50K relative to the reference. This explains a model prediction, which may be wrong.",
+        "reasoning_content": "",
+        "tool_calls": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 423,
+    "completion_tokens": 128,
+    "total_tokens": 551,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "stats": {},
+  "system_fingerprint": "qwen3-4b-instruct-2507-mlx"
+}

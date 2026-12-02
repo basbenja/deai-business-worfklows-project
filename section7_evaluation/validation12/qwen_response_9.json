@@ -1,0 +1,29 @@
+{
+  "id": "chatcmpl-rtlxchfn87k9v8ngeoxnn",
+  "object": "chat.completion",
+  "created": 1795707816,
+  "model": "qwen3-4b-instruct-2507-mlx",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "P(income >50K) is 99.76%, P(income <=50K) is 0.24%. The three largest absolute contributions are: capital-gain (+65.35 percentage points), marital-status (+7.78 percentage points), and relationship (+2.85 percentage points). These increase the probability of earning >50K. The occupation (-2.63), binary-age (-1.81), and education-num (-1.57) decrease it. This explains a model prediction, which may be wrong.",
+        "reasoning_content": "",
+        "tool_calls": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 633,
+    "completion_tokens": 121,
+    "total_tokens": 754,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "stats": {},
+  "system_fingerprint": "qwen3-4b-instruct-2507-mlx"
+}

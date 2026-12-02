@@ -1,0 +1,29 @@
+{
+  "id": "chatcmpl-ik0pcyyvpfr7nz7d1yuwrm",
+  "object": "chat.completion",
+  "created": 1795707799,
+  "model": "qwen3-4b-instruct-2507-mlx",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "P(income >50K) is 26.88%, P(income <=50K) is 73.12%. The three largest absolute contributions are: occupation \"Handlers-cleaners\" (-19.75 percentage points), which decreases P(>50K); marital-status \"Married-civ-spouse\" (+8.45), which increases it; and capital-gain \"0\" (-3.25), decreasing P(>50K). These effects explain the model's prediction of <=50K, which may be wrong.",
+        "reasoning_content": "",
+        "tool_calls": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 624,
+    "completion_tokens": 123,
+    "total_tokens": 747,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "stats": {},
+  "system_fingerprint": "qwen3-4b-instruct-2507-mlx"
+}

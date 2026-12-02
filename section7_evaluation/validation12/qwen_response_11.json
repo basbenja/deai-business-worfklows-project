@@ -1,0 +1,29 @@
+{
+  "id": "chatcmpl-r37hts9x46tk1v1gatp8",
+  "object": "chat.completion",
+  "created": 1795707826,
+  "model": "qwen3-4b-instruct-2507-mlx",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "P(income >50K) is 82.76%, P(income <=50K) is 17.24%. The three largest contributions to increasing P(income >50K) are education-num (+20.95 percentage points), occupation (Exec-managerial, +8.2), and binary-age (1, +7.06). These features push the prediction toward >50K relative to baseline. The effect of relationship (Husband, +6.73) is also notable but ranked lower. This explains a model prediction, which may be wrong.",
+        "reasoning_content": "",
+        "tool_calls": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 629,
+    "completion_tokens": 128,
+    "total_tokens": 757,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "stats": {},
+  "system_fingerprint": "qwen3-4b-instruct-2507-mlx"
+}

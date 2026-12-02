@@ -1,0 +1,5 @@
+P(income >50K) is 99.84%, P(income <=50K) is 0.16%.  
+"capital-gain" increases P(>50K) by 49.78 percentage points.  
+"education-num" increases P(>50K) by 4.77 percentage points.  
+"hours-per-week" increases P(>50K) by 3.95 percentage points.  
+All three contributions push the prediction toward ">50K" relative to the reference. This explains a model prediction, which may be wrong.

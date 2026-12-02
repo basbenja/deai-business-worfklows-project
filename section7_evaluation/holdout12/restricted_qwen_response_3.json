@@ -1,0 +1,29 @@
+{
+  "id": "chatcmpl-x2ae7mky66bkxuj8gmcc",
+  "object": "chat.completion",
+  "created": 1795708325,
+  "model": "qwen3-4b-instruct-2507-mlx",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "P(income >50K) is 15.99%, P(income <=50K) is 84.01%. The model predicts <=50K. \"Farming-fishing\" reduces P(>50K) by 19.78 percentage points. \"Married-civ-spouse\" increases P(>50K) by 6.11 percentage points. \"Capital-gain\" of 0 decreases P(>50K) by 3.81 percentage points. These three contributions explain the prediction, which may be wrong.",
+        "reasoning_content": "",
+        "tool_calls": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 421,
+    "completion_tokens": 127,
+    "total_tokens": 548,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "stats": {},
+  "system_fingerprint": "qwen3-4b-instruct-2507-mlx"
+}
