@@ -1,0 +1,29 @@
+{
+  "id": "chatcmpl-bthxiuw240rriw4d8cgf",
+  "object": "chat.completion",
+  "created": 1796586756,
+  "model": "qwen3-4b-instruct-2507-mlx",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "P(income >50K) is 0.23%, P(income <=50K) is 99.77%. The model predicts <=50K. Three features decrease P(income >50K) relative to the reference: capital-gain (-14.55 percentage points), education-num (-9.42 percentage points), and occupation \"Farming-fishing\" (-6.63 percentage points). All three contributions reduce the probability of earning >50K, shifting the prediction strongly toward <=50K. This explains a model prediction, which may be wrong.",
+        "reasoning_content": "",
+        "tool_calls": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 419,
+    "completion_tokens": 128,
+    "total_tokens": 547,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "stats": {},
+  "system_fingerprint": "qwen3-4b-instruct-2507-mlx"
+}

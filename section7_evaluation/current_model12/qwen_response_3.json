@@ -1,0 +1,29 @@
+{
+  "id": "chatcmpl-8mtgy0wfn8auseh2fcc6l9",
+  "object": "chat.completion",
+  "created": 1796586771,
+  "model": "qwen3-4b-instruct-2507-mlx",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "The model predicts income \u226450K with 99.95% probability. P(income >50K) is 0.05%, and P(income \u226450K) is 99.95%. Three features reduce the chance of >50K: \"Never-married\" (\u22127.79 percentage points), \"Other-relative\" in relationship (\u22126.71 percentage points), and \"Machine-op-inspct\" occupation (\u22125.39 percentage points). These negative contributions decrease P(income >50K) relative to the reference. This explains a model prediction, which may be wrong.",
+        "reasoning_content": "",
+        "tool_calls": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 419,
+    "completion_tokens": 137,
+    "total_tokens": 556,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "stats": {},
+  "system_fingerprint": "qwen3-4b-instruct-2507-mlx"
+}

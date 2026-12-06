@@ -1,0 +1,1 @@
+P(income >50K) is 24.51%, P(income <=50K) is 75.49%. The model predicts <=50K. "occupation=Handlers-cleaners" decreases P(>50K) by 20.07 percentage points. "marital-status=Married-civ-spouse" increases P(>50K) by 9.11 percentage points. "capital-gain=0" decreases P(>50K) by 3.33 percentage points. These three contributions explain the prediction, which may be wrong.

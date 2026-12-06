@@ -1,0 +1,5 @@
+P(income >50K) is 99.64%, P(income <=50K) is 0.36%.  
+A capital-gain of 7,298 increases P(>50K) by 65.09 percentage points.  
+Marital status "Married-civ-spouse" increases P(>50K) by 7.94 percentage points.  
+Occupation "Craft-repair" decreases P(>50K) by 3.34 percentage points.  
+These three contributions explain the model's prediction that income is >50K, which may be wrong.

@@ -1,0 +1,29 @@
+{
+  "id": "chatcmpl-4twcq3qbh6f3b51xwohxpf",
+  "object": "chat.completion",
+  "created": 1796586761,
+  "model": "qwen3-4b-instruct-2507-mlx",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "The model predicts income \u226450K with 93.11%. P(income >50K) is 6.89%, lower than the reference 30.45%.  \n\nThree contributions affect this:  \n- \"occupation\": Handlers-cleaners reduces P(>50K) by 11.59 percentage points.  \n- \"native-country\": Mexico reduces P(>50K) by 6.56 percentage points.  \n- \"marital-status\": Married-civ-spouse increases P(>50K) by 5.58 percentage points.  \n\nThese explain the prediction, which may be wrong.",
+        "reasoning_content": "",
+        "tool_calls": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 418,
+    "completion_tokens": 139,
+    "total_tokens": 557,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "stats": {},
+  "system_fingerprint": "qwen3-4b-instruct-2507-mlx"
+}

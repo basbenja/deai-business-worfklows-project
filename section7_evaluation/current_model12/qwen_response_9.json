@@ -1,0 +1,29 @@
+{
+  "id": "chatcmpl-4m7lghvxlv5zvv9dd5t7ra",
+  "object": "chat.completion",
+  "created": 1796586799,
+  "model": "qwen3-4b-instruct-2507-mlx",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "P(income >50K) is 99.64%, P(income <=50K) is 0.36%.  \nA capital-gain of 7,298 increases P(>50K) by 65.09 percentage points.  \nMarital status \"Married-civ-spouse\" increases P(>50K) by 7.94 percentage points.  \nOccupation \"Craft-repair\" decreases P(>50K) by 3.34 percentage points.  \nThese three contributions explain the model's prediction that income is >50K, which may be wrong.",
+        "reasoning_content": "",
+        "tool_calls": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 425,
+    "completion_tokens": 138,
+    "total_tokens": 563,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "stats": {},
+  "system_fingerprint": "qwen3-4b-instruct-2507-mlx"
+}
