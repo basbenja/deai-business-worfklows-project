@@ -1,0 +1,29 @@
+{
+  "id": "chatcmpl-23dbq3z8h1nnkkrbmwxbq",
+  "object": "chat.completion",
+  "created": 1795708356,
+  "model": "qwen3-4b-instruct-2507-mlx",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "P(income >50K) is 98.44%, P(income <=50K) is 1.56%. The model predicts \">50K\". Three features drive this: capital-loss (+42.37 percentage points) increases P(>50K); marital-status (Married-civ-spouse) adds 14.6 percentage points; education-num (13) contributes 8.2 percentage points. All three increase the probability of >50K relative to the reference. This explains a model prediction, which may be wrong.",
+        "reasoning_content": "",
+        "tool_calls": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 422,
+    "completion_tokens": 123,
+    "total_tokens": 545,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "stats": {},
+  "system_fingerprint": "qwen3-4b-instruct-2507-mlx"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "chatcmpl-3wws4iiimogv2nu9nouutf",
+  "object": "chat.completion",
+  "created": 1795707793,
+  "model": "qwen3-4b-instruct-2507-mlx",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "P(income >50K) is 32.01%, P(income <=50K) is 67.99%. The three largest absolute contributions are: marital-status (Married-civ-spouse) increases P(>50K) by 7.46 percentage points; education-num (9) decreases it by 7.09; occupation (Craft-repair) decreases it by 5.57. This explains a model prediction, which may be wrong.",
+        "reasoning_content": "",
+        "tool_calls": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 627,
+    "completion_tokens": 107,
+    "total_tokens": 734,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "stats": {},
+  "system_fingerprint": "qwen3-4b-instruct-2507-mlx"
+}

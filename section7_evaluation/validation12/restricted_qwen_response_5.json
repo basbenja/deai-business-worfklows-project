@@ -1,0 +1,29 @@
+{
+  "id": "chatcmpl-e2waaddxrs9kn47adqbc3k",
+  "object": "chat.completion",
+  "created": 1795707873,
+  "model": "qwen3-4b-instruct-2507-mlx",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "P(income >50K) is 32.01%, P(income <=50K) is 67.99%. The model predicts <=50K.  \n\n\"Marital-status\": Married-civ-spouse increases P(>50K) by 7.46 percentage points.  \n\"education-num\": value 9 decreases P(>50K) by 7.09 percentage points.  \n\"occupation\": Craft-repair decreases P(>50K) by 5.57 percentage points.  \n\nThese three contributions explain the prediction, which may be wrong.",
+        "reasoning_content": "",
+        "tool_calls": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 419,
+    "completion_tokens": 131,
+    "total_tokens": 550,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "stats": {},
+  "system_fingerprint": "qwen3-4b-instruct-2507-mlx"
+}

@@ -1,0 +1,12 @@
+{
+  "model_sha256": "84558a5f873a5eabe06b3b200de02b8e65019ee281f4b69e79c7d647fc13b9ae",
+  "age_categories": [
+    "Older",
+    "Younger"
+  ],
+  "selection": "Four previously unused validation examples in each P(>50K) band [0,.2), [.2,.8), [.8,1]. Excludes demo rows and previous development/holdout records by feature values.",
+  "prompt_unchanged": true,
+  "temperature": 0,
+  "llm": "qwen3-4b-instruct-2507-mlx",
+  "sample_size": 12
+}

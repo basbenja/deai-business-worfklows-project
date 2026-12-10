@@ -1,0 +1,113 @@
+{
+  "model": "qwen3-4b-instruct-2507-mlx",
+  "temperature": 0,
+  "sample_size": 12,
+  "protocol": "Prompt frozen after development on separate 12 rows. Next four validation rows in each predicted-probability band [0,.2), [.2,.8), [.8,1]. No row overlap with prompt-development set. No changes made after viewing these responses.",
+  "review": "Manual comparison with generated SHAP records; approximate SHAP additivity checked separately.",
+  "results": {
+    "correct_class_probabilities": 12,
+    "correct_top3_features_directions_magnitudes_units": 12,
+    "responses_with_confusing_comparison": 1,
+    "complete_generations": 12
+  },
+  "issue": "Case 5: initial sentence appears to compare P(<=50K)=70% with the >50K reference=30.27% and call it lower. Subsequent explicitly labelled probabilities and feature effects are correct. Do not describe all 12 responses as entirely correct.",
+  "limitations": "Small purposive sample, one generation per row, one reviewer. This tests verbalisation fidelity, not classifier accuracy, fairness, causal validity, or comprehension by lay readers. No general reliability or grade guarantee. Baseline classifier only.",
+  "cases": [
+    {
+      "case": 0,
+      "row_index": 11433,
+      "class_probabilities_correct": true,
+      "top3_features_directions_magnitudes_units_correct": true,
+      "confusing_comparison": false,
+      "response": "P(income >50K) is 0.42%, P(income <=50K) is 99.58%. The model predicts <=50K. Three features decrease P(income >50K) relative to the reference: \"marital-status\" as \"Separated\" (-8.39 percentage points), \"occupation\" as \"Other-service\" (-7.54 percentage points), and \"education-num\" as 9 (-5.09 percentage points). All three contributions reduce the probability of earning >50K, shifting the prediction toward <=50K. This explains a model prediction, which may be wrong."
+    },
+    {
+      "case": 1,
+      "row_index": 26109,
+      "class_probabilities_correct": true,
+      "top3_features_directions_magnitudes_units_correct": true,
+      "confusing_comparison": false,
+      "response": "P(income >50K) is 1.87%, P(income <=50K) is 98.13%. The model predicts <=50K. Three features decrease P(income >50K) compared to the reference: \"marital-status\" being \"Separated\" reduces it by 8.66 percentage points, \"hours-per-week\" at 30 reduces it by 8.17 percentage points, and \"occupation\" as \"Craft-repair\" reduces it by 4.71 percentage points. All three contributions lower the probability of earning >50K, shifting the prediction toward <=50K. This explains a model prediction, which may be wrong."
+    },
+    {
+      "case": 2,
+      "row_index": 19089,
+      "class_probabilities_correct": true,
+      "top3_features_directions_magnitudes_units_correct": true,
+      "confusing_comparison": false,
+      "response": "P(income >50K) is 10.07%, P(income <=50K) is 89.93%. The model predicts <=50K. Three key contributions: \"relationship\" being \"Unmarried\" decreases P(>50K) by 6.79 percentage points; \"workclass\" as \"Federal-gov\" increases it by 6.58 percentage points; \"sex\" being \"Female\" decreases P(>50K) by 6.0 percentage points. Despite the positive workclass effect, two negative effects dominate, pulling the prediction toward <=50K. This explains a model prediction, which may be wrong."
+    },
+    {
+      "case": 3,
+      "row_index": 690,
+      "class_probabilities_correct": true,
+      "top3_features_directions_magnitudes_units_correct": true,
+      "confusing_comparison": false,
+      "response": "P(income >50K) is 15.99%, P(income <=50K) is 84.01%. The model predicts <=50K. \"Farming-fishing\" reduces P(>50K) by 19.78 percentage points. \"Married-civ-spouse\" increases P(>50K) by 6.11 percentage points. \"Capital-gain\" of 0 decreases P(>50K) by 3.81 percentage points. These three contributions explain the prediction, which may be wrong."
+    },
+    {
+      "case": 4,
+      "row_index": 14182,
+      "class_probabilities_correct": true,
+      "top3_features_directions_magnitudes_units_correct": true,
+      "confusing_comparison": false,
+      "response": "P(income >50K) is 39.94%, P(income <=50K) is 60.06%. The model predicts <=50K.  \n\n\"Marital-status: Married-civ-spouse\" increases P(>50K) by 10.37 percentage points.  \n\"Relationship: Wife\" increases P(>50K) by 7.17 percentage points.  \n\"Occupation: Transport-moving\" decreases P(>50K) by 5.96 percentage points.  \n\nThese three contributions explain the prediction, which may be wrong."
+    },
+    {
+      "case": 5,
+      "row_index": 20101,
+      "class_probabilities_correct": true,
+      "top3_features_directions_magnitudes_units_correct": true,
+      "confusing_comparison": true,
+      "response": "The model predicts income \u226450K with 70% probability, slightly lower than the reference 30.27% for >50K. P(income >50K) is 30.0%, P(income \u226450K) is 70.0%.  \n\n\"Transport-moving\" occupation decreases P(>50K) by 10.19 percentage points. \"Married-civ-spouse\" increases P(>50K) by 8.0 percentage points. Binary-age \"1\" increases P(>50K) by 4.76 percentage points.  \n\nThese three contributions explain the prediction, which may be wrong."
+    },
+    {
+      "case": 6,
+      "row_index": 5264,
+      "class_probabilities_correct": true,
+      "top3_features_directions_magnitudes_units_correct": true,
+      "confusing_comparison": false,
+      "response": "P(income >50K) is 51.5%, P(income <=50K) is 48.5%. The model predicts \">50K\". Three features boost the prediction: \"marital-status\" (Married-civ-spouse) increases P(>50K) by 10.9 percentage points; \"binary-age\" (value 1) adds 7.55 percentage points; \"relationship\" (Husband) contributes 4.95 percentage points. All three increase P(>50K) relative to the reference, explaining why the prediction favors >50K. This explains a model prediction, which may be wrong."
+    },
+    {
+      "case": 7,
+      "row_index": 10808,
+      "class_probabilities_correct": true,
+      "top3_features_directions_magnitudes_units_correct": true,
+      "confusing_comparison": false,
+      "response": "P(income >50K) is 78.1%, P(income <=50K) is 21.9%. The model predicts \">50K\". Three features boost the prediction: \"education-num\" (13.76 percentage points) increases P(>50K), \"marital-status\" (10.69 percentage points) increases it, and \"occupation\" (8.11 percentage points) also increases it. All three contributions push the prediction upward from the reference (30.3%). This explains a model prediction, which may be wrong."
+    },
+    {
+      "case": 8,
+      "row_index": 24625,
+      "class_probabilities_correct": true,
+      "top3_features_directions_magnitudes_units_correct": true,
+      "confusing_comparison": false,
+      "response": "P(income >50K) is 99.84%, P(income <=50K) is 0.16%.  \n\"capital-gain\" increases P(>50K) by 49.78 percentage points.  \n\"education-num\" increases P(>50K) by 4.77 percentage points.  \n\"hours-per-week\" increases P(>50K) by 3.95 percentage points.  \nAll three contributions push the prediction toward \">50K\" relative to the reference. This explains a model prediction, which may be wrong."
+    },
+    {
+      "case": 9,
+      "row_index": 17650,
+      "class_probabilities_correct": true,
+      "top3_features_directions_magnitudes_units_correct": true,
+      "confusing_comparison": false,
+      "response": "P(income >50K) is 98.44%, P(income <=50K) is 1.56%. The model predicts \">50K\". Three features drive this: capital-loss (+42.37 percentage points) increases P(>50K); marital-status (Married-civ-spouse) adds 14.6 percentage points; education-num (13) contributes 8.2 percentage points. All three increase the probability of >50K relative to the reference. This explains a model prediction, which may be wrong."
+    },
+    {
+      "case": 10,
+      "row_index": 18542,
+      "class_probabilities_correct": true,
+      "top3_features_directions_magnitudes_units_correct": true,
+      "confusing_comparison": false,
+      "response": "P(income >50K) is 99.77%, P(income <=50K) is 0.23%. The model predicts \">50K\". Three features drive this: capital-gain (+52.47 percentage points) strongly increases P(>50K); marital-status (Married-civ-spouse) adds 6.28 percentage points; relationship (Wife) adds 5.75 percentage points. All three increase the probability of >50K relative to the reference. This explains a model prediction, which may be wrong."
+    },
+    {
+      "case": 11,
+      "row_index": 30768,
+      "class_probabilities_correct": true,
+      "top3_features_directions_magnitudes_units_correct": true,
+      "confusing_comparison": false,
+      "response": "P(income >50K) is 98.97%, P(income <=50K) is 1.03%.  \n\"capital-loss\" adds 23.5 percentage points, increasing P(>50K).  \n\"education-num\" adds 14.96 percentage points, increasing P(>50K).  \n\"marital-status\" adds 9.23 percentage points, increasing P(>50K).  \nAll three contributions boost the prediction of >50K relative to the reference. This explains a model prediction, which may be wrong."
+    }
+  ]
+}

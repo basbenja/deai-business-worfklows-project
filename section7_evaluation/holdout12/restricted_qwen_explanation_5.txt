@@ -1,0 +1,5 @@
+The model predicts income ≤50K with 70% probability, slightly lower than the reference 30.27% for >50K. P(income >50K) is 30.0%, P(income ≤50K) is 70.0%.  
+
+"Transport-moving" occupation decreases P(>50K) by 10.19 percentage points. "Married-civ-spouse" increases P(>50K) by 8.0 percentage points. Binary-age "1" increases P(>50K) by 4.76 percentage points.  
+
+These three contributions explain the prediction, which may be wrong.

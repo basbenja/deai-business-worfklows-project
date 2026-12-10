@@ -1,0 +1,8 @@
+The model predicts income ≤50K with 93.11%. P(income >50K) is 6.89%, lower than the reference 30.45%.  
+
+Three contributions affect this:  
+- "occupation": Handlers-cleaners reduces P(>50K) by 11.59 percentage points.  
+- "native-country": Mexico reduces P(>50K) by 6.56 percentage points.  
+- "marital-status": Married-civ-spouse increases P(>50K) by 5.58 percentage points.  
+
+These explain the prediction, which may be wrong.

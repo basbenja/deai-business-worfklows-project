@@ -1,0 +1,29 @@
+{
+  "id": "chatcmpl-wcu8tg6fnomhyjgq44bn6r",
+  "object": "chat.completion",
+  "created": 1795707781,
+  "model": "qwen3-4b-instruct-2507-mlx",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "P(income >50K) is 4.34%, P(income <=50K) is 95.66%. The three largest absolute contributions are: \"occupation\" (Handlers-cleaners) decreasing P(>50K) by 11.34 percentage points, \"native-country\" (Mexico) decreasing it by 8.45, and \"education-num\" (9) decreasing it by 4.78. These effects reduce the chance of earning over $50K. The positive contributions are \"marital-status\" (Married-civ-spouse) adding 4.39, \"relationship\" (Wife) adding 3.06, and \"race\" (White) adding 0.03. This explains a model prediction, which may be wrong.",
+        "reasoning_content": "",
+        "tool_calls": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 623,
+    "completion_tokens": 174,
+    "total_tokens": 797,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "stats": {},
+  "system_fingerprint": "qwen3-4b-instruct-2507-mlx"
+}

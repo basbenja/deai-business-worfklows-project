@@ -1,0 +1,29 @@
+{
+  "id": "chatcmpl-z420tnyz968m3v0j3clzl",
+  "object": "chat.completion",
+  "created": 1795707768,
+  "model": "qwen3-4b-instruct-2507-mlx",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "P(income >50K) is 0.36%, P(income <=50K) is 99.64%. The three largest negative contributions are: \"Never-married\" (-9.21 percentage points), \"Handlers-cleaners\" (-6.22 percentage points), and \"capital-gain=0\" (-3.85 percentage points). These reduce the chance of earning >50K. \"Male\" adds 0.25 percentage points, slightly increasing the probability. This explains a model prediction, which may be wrong.",
+        "reasoning_content": "",
+        "tool_calls": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 628,
+    "completion_tokens": 120,
+    "total_tokens": 748,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "stats": {},
+  "system_fingerprint": "qwen3-4b-instruct-2507-mlx"
+}

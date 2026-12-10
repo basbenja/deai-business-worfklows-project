@@ -1,0 +1,1 @@
+P(income >50K) is 32.01%, P(income <=50K) is 67.99%. The three largest absolute contributions are: marital-status (Married-civ-spouse) increases P(>50K) by 7.46 percentage points; education-num (9) decreases it by 7.09; occupation (Craft-repair) decreases it by 5.57. This explains a model prediction, which may be wrong.

@@ -1,0 +1,818 @@
+[
+  {
+    "row_index": 11433,
+    "prediction": "<=50K",
+    "probability_gt50k": 0.004227522392448875,
+    "reference_probability": 0.3026797813487771,
+    "contributions": [
+      {
+        "feature": "marital-status",
+        "value": "Separated",
+        "contribution_probability": -0.08386525393197139
+      },
+      {
+        "feature": "occupation",
+        "value": "Other-service",
+        "contribution_probability": -0.07536466272406363
+      },
+      {
+        "feature": "education-num",
+        "value": "9",
+        "contribution_probability": -0.050939899313779936
+      },
+      {
+        "feature": "capital-gain",
+        "value": "0",
+        "contribution_probability": -0.03820458526194359
+      },
+      {
+        "feature": "relationship",
+        "value": "Not-in-family",
+        "contribution_probability": -0.028953255670153583
+      },
+      {
+        "feature": "binary-age",
+        "value": "0",
+        "contribution_probability": -0.024025488329313827
+      },
+      {
+        "feature": "hours-per-week",
+        "value": "40",
+        "contribution_probability": -0.007101903666671576
+      },
+      {
+        "feature": "workclass",
+        "value": "Private",
+        "contribution_probability": 0.0055631415518387515
+      },
+      {
+        "feature": "sex",
+        "value": "Male",
+        "contribution_probability": 0.004294317376876374
+      },
+      {
+        "feature": "native-country",
+        "value": "United-States",
+        "contribution_probability": 0.00023680099044557298
+      },
+      {
+        "feature": "race",
+        "value": "White",
+        "contribution_probability": -9.146997759139144e-05
+      },
+      {
+        "feature": "capital-loss",
+        "value": "0",
+        "contribution_probability": 0.0
+      }
+    ]
+  },
+  {
+    "row_index": 26109,
+    "prediction": "<=50K",
+    "probability_gt50k": 0.018681801654330765,
+    "reference_probability": 0.3026797813487771,
+    "contributions": [
+      {
+        "feature": "marital-status",
+        "value": "Separated",
+        "contribution_probability": -0.08663222400949898
+      },
+      {
+        "feature": "hours-per-week",
+        "value": "30",
+        "contribution_probability": -0.08166800629556223
+      },
+      {
+        "feature": "occupation",
+        "value": "Craft-repair",
+        "contribution_probability": -0.04705018710960276
+      },
+      {
+        "feature": "capital-gain",
+        "value": "0",
+        "contribution_probability": -0.03829663003958811
+      },
+      {
+        "feature": "relationship",
+        "value": "Not-in-family",
+        "contribution_probability": -0.03156173085376969
+      },
+      {
+        "feature": "education-num",
+        "value": "11",
+        "contribution_probability": -0.027324100680005077
+      },
+      {
+        "feature": "binary-age",
+        "value": "1",
+        "contribution_probability": 0.014555530457665352
+      },
+      {
+        "feature": "workclass",
+        "value": "Private",
+        "contribution_probability": 0.00871718016047964
+      },
+      {
+        "feature": "sex",
+        "value": "Male",
+        "contribution_probability": 0.005190584374305996
+      },
+      {
+        "feature": "native-country",
+        "value": "United-States",
+        "contribution_probability": 0.0021323364855185003
+      },
+      {
+        "feature": "race",
+        "value": "White",
+        "contribution_probability": -0.0020607321843889746
+      },
+      {
+        "feature": "capital-loss",
+        "value": "0",
+        "contribution_probability": 0.0
+      }
+    ]
+  },
+  {
+    "row_index": 19089,
+    "prediction": "<=50K",
+    "probability_gt50k": 0.10065947067109404,
+    "reference_probability": 0.3026797813487771,
+    "contributions": [
+      {
+        "feature": "relationship",
+        "value": "Unmarried",
+        "contribution_probability": -0.0679453257728963
+      },
+      {
+        "feature": "workclass",
+        "value": "Federal-gov",
+        "contribution_probability": 0.06584058217099716
+      },
+      {
+        "feature": "sex",
+        "value": "Female",
+        "contribution_probability": -0.06001432997600621
+      },
+      {
+        "feature": "race",
+        "value": "Amer-Indian-Eskimo",
+        "contribution_probability": -0.0490699362946795
+      },
+      {
+        "feature": "marital-status",
+        "value": "Widowed",
+        "contribution_probability": -0.044433398379482666
+      },
+      {
+        "feature": "capital-gain",
+        "value": "0",
+        "contribution_probability": -0.037195557724550424
+      },
+      {
+        "feature": "education-num",
+        "value": "10",
+        "contribution_probability": -0.02902648059653014
+      },
+      {
+        "feature": "occupation",
+        "value": "Prof-specialty",
+        "contribution_probability": 0.024354700451072783
+      },
+      {
+        "feature": "hours-per-week",
+        "value": "40",
+        "contribution_probability": -0.017820989771692268
+      },
+      {
+        "feature": "binary-age",
+        "value": "1",
+        "contribution_probability": 0.014568661226515284
+      },
+      {
+        "feature": "native-country",
+        "value": "United-States",
+        "contribution_probability": -0.0012782360104308707
+      },
+      {
+        "feature": "capital-loss",
+        "value": "0",
+        "contribution_probability": 0.0
+      }
+    ]
+  },
+  {
+    "row_index": 690,
+    "prediction": "<=50K",
+    "probability_gt50k": 0.15990613711130353,
+    "reference_probability": 0.3026797813487771,
+    "contributions": [
+      {
+        "feature": "occupation",
+        "value": "Farming-fishing",
+        "contribution_probability": -0.19778391405682877
+      },
+      {
+        "feature": "marital-status",
+        "value": "Married-civ-spouse",
+        "contribution_probability": 0.061068350914101344
+      },
+      {
+        "feature": "capital-gain",
+        "value": "0",
+        "contribution_probability": -0.03811401330134894
+      },
+      {
+        "feature": "binary-age",
+        "value": "1",
+        "contribution_probability": 0.03578065409965488
+      },
+      {
+        "feature": "education-num",
+        "value": "10",
+        "contribution_probability": -0.030437743191396416
+      },
+      {
+        "feature": "relationship",
+        "value": "Husband",
+        "contribution_probability": 0.026736297755815586
+      },
+      {
+        "feature": "workclass",
+        "value": "Local-gov",
+        "contribution_probability": -0.015405740631550011
+      },
+      {
+        "feature": "hours-per-week",
+        "value": "40",
+        "contribution_probability": 0.010545435920612667
+      },
+      {
+        "feature": "sex",
+        "value": "Male",
+        "contribution_probability": 0.0036756779342786345
+      },
+      {
+        "feature": "native-country",
+        "value": "United-States",
+        "contribution_probability": 0.0015698606026529837
+      },
+      {
+        "feature": "race",
+        "value": "White",
+        "contribution_probability": -0.0004085102834655019
+      },
+      {
+        "feature": "capital-loss",
+        "value": "0",
+        "contribution_probability": 0.0
+      }
+    ]
+  },
+  {
+    "row_index": 14182,
+    "prediction": "<=50K",
+    "probability_gt50k": 0.3994199893663279,
+    "reference_probability": 0.3026797813487771,
+    "contributions": [
+      {
+        "feature": "marital-status",
+        "value": "Married-civ-spouse",
+        "contribution_probability": 0.1036966555162693
+      },
+      {
+        "feature": "relationship",
+        "value": "Wife",
+        "contribution_probability": 0.07168726057211179
+      },
+      {
+        "feature": "occupation",
+        "value": "Transport-moving",
+        "contribution_probability": -0.05959880203684368
+      },
+      {
+        "feature": "education-num",
+        "value": "9",
+        "contribution_probability": -0.051342305780376865
+      },
+      {
+        "feature": "binary-age",
+        "value": "1",
+        "contribution_probability": 0.04636876129010916
+      },
+      {
+        "feature": "capital-gain",
+        "value": "0",
+        "contribution_probability": -0.0361849109534762
+      },
+      {
+        "feature": "hours-per-week",
+        "value": "40",
+        "contribution_probability": 0.01515249107296717
+      },
+      {
+        "feature": "workclass",
+        "value": "Private",
+        "contribution_probability": 0.010129705675983623
+      },
+      {
+        "feature": "sex",
+        "value": "Female",
+        "contribution_probability": -0.004758796406883825
+      },
+      {
+        "feature": "native-country",
+        "value": "United-States",
+        "contribution_probability": 0.0032972125342228807
+      },
+      {
+        "feature": "race",
+        "value": "White",
+        "contribution_probability": -0.0017070634665327876
+      },
+      {
+        "feature": "capital-loss",
+        "value": "0",
+        "contribution_probability": 0.0
+      }
+    ]
+  },
+  {
+    "row_index": 20101,
+    "prediction": "<=50K",
+    "probability_gt50k": 0.30004498852651057,
+    "reference_probability": 0.3026797813487771,
+    "contributions": [
+      {
+        "feature": "occupation",
+        "value": "Transport-moving",
+        "contribution_probability": -0.10187414335100779
+      },
+      {
+        "feature": "marital-status",
+        "value": "Married-civ-spouse",
+        "contribution_probability": 0.07998119664019374
+      },
+      {
+        "feature": "binary-age",
+        "value": "1",
+        "contribution_probability": 0.04764037443469492
+      },
+      {
+        "feature": "capital-gain",
+        "value": "0",
+        "contribution_probability": -0.03668915085401155
+      },
+      {
+        "feature": "relationship",
+        "value": "Husband",
+        "contribution_probability": 0.03499372458673969
+      },
+      {
+        "feature": "race",
+        "value": "Black",
+        "contribution_probability": -0.023475984236830658
+      },
+      {
+        "feature": "workclass",
+        "value": "Local-gov",
+        "contribution_probability": -0.020091634105252228
+      },
+      {
+        "feature": "hours-per-week",
+        "value": "40",
+        "contribution_probability": 0.01942594851431908
+      },
+      {
+        "feature": "education-num",
+        "value": "11",
+        "contribution_probability": -0.012059780907113597
+      },
+      {
+        "feature": "sex",
+        "value": "Male",
+        "contribution_probability": 0.007456693393975755
+      },
+      {
+        "feature": "native-country",
+        "value": "United-States",
+        "contribution_probability": 0.002057963062025862
+      },
+      {
+        "feature": "capital-loss",
+        "value": "0",
+        "contribution_probability": 0.0
+      }
+    ]
+  },
+  {
+    "row_index": 5264,
+    "prediction": ">50K",
+    "probability_gt50k": 0.5150438965792864,
+    "reference_probability": 0.3026797813487771,
+    "contributions": [
+      {
+        "feature": "marital-status",
+        "value": "Married-civ-spouse",
+        "contribution_probability": 0.10902153719642302
+      },
+      {
+        "feature": "binary-age",
+        "value": "1",
+        "contribution_probability": 0.0754773536709551
+      },
+      {
+        "feature": "relationship",
+        "value": "Husband",
+        "contribution_probability": 0.04950909591214263
+      },
+      {
+        "feature": "capital-gain",
+        "value": "0",
+        "contribution_probability": -0.030069181827146768
+      },
+      {
+        "feature": "workclass",
+        "value": "Private",
+        "contribution_probability": 0.019755903156910302
+      },
+      {
+        "feature": "education-num",
+        "value": "10",
+        "contribution_probability": -0.01863395277141926
+      },
+      {
+        "feature": "sex",
+        "value": "Male",
+        "contribution_probability": 0.0073443554021878615
+      },
+      {
+        "feature": "occupation",
+        "value": "Sales",
+        "contribution_probability": -0.0060944727167446784
+      },
+      {
+        "feature": "native-country",
+        "value": "United-States",
+        "contribution_probability": 0.003911655593433314
+      },
+      {
+        "feature": "hours-per-week",
+        "value": "40",
+        "contribution_probability": 0.003868138551868075
+      },
+      {
+        "feature": "race",
+        "value": "White",
+        "contribution_probability": -0.001726316938100525
+      },
+      {
+        "feature": "capital-loss",
+        "value": "0",
+        "contribution_probability": 0.0
+      }
+    ]
+  },
+  {
+    "row_index": 10808,
+    "prediction": ">50K",
+    "probability_gt50k": 0.7809728354695389,
+    "reference_probability": 0.3026797813487771,
+    "contributions": [
+      {
+        "feature": "education-num",
+        "value": "14",
+        "contribution_probability": 0.1375593408408847
+      },
+      {
+        "feature": "marital-status",
+        "value": "Married-civ-spouse",
+        "contribution_probability": 0.1069432319718849
+      },
+      {
+        "feature": "occupation",
+        "value": "Prof-specialty",
+        "contribution_probability": 0.08107393785131127
+      },
+      {
+        "feature": "relationship",
+        "value": "Husband",
+        "contribution_probability": 0.06473875775660853
+      },
+      {
+        "feature": "binary-age",
+        "value": "1",
+        "contribution_probability": 0.06086591563109126
+      },
+      {
+        "feature": "hours-per-week",
+        "value": "40",
+        "contribution_probability": 0.039639338507646275
+      },
+      {
+        "feature": "capital-gain",
+        "value": "0",
+        "contribution_probability": -0.02438614343117759
+      },
+      {
+        "feature": "sex",
+        "value": "Male",
+        "contribution_probability": 0.012517540813111284
+      },
+      {
+        "feature": "workclass",
+        "value": "State-gov",
+        "contribution_probability": -0.0010611123734586587
+      },
+      {
+        "feature": "native-country",
+        "value": "United-States",
+        "contribution_probability": 0.0009103333797000401
+      },
+      {
+        "feature": "race",
+        "value": "White",
+        "contribution_probability": -0.0005080868268405869
+      },
+      {
+        "feature": "capital-loss",
+        "value": "0",
+        "contribution_probability": 0.0
+      }
+    ]
+  },
+  {
+    "row_index": 24625,
+    "prediction": ">50K",
+    "probability_gt50k": 0.9983857800447323,
+    "reference_probability": 0.3026797813487771,
+    "contributions": [
+      {
+        "feature": "capital-gain",
+        "value": "15024",
+        "contribution_probability": 0.49784066434599594
+      },
+      {
+        "feature": "education-num",
+        "value": "13",
+        "contribution_probability": 0.04772164780717977
+      },
+      {
+        "feature": "hours-per-week",
+        "value": "50",
+        "contribution_probability": 0.0394865153542003
+      },
+      {
+        "feature": "marital-status",
+        "value": "Married-civ-spouse",
+        "contribution_probability": 0.03764861505042099
+      },
+      {
+        "feature": "occupation",
+        "value": "Exec-managerial",
+        "contribution_probability": 0.03062749557129535
+      },
+      {
+        "feature": "binary-age",
+        "value": "1",
+        "contribution_probability": 0.02160749034082385
+      },
+      {
+        "feature": "relationship",
+        "value": "Husband",
+        "contribution_probability": 0.017483526027670247
+      },
+      {
+        "feature": "sex",
+        "value": "Male",
+        "contribution_probability": 0.004497734550129362
+      },
+      {
+        "feature": "workclass",
+        "value": "State-gov",
+        "contribution_probability": -0.002399348130094492
+      },
+      {
+        "feature": "native-country",
+        "value": "United-States",
+        "contribution_probability": 0.0007548587540319535
+      },
+      {
+        "feature": "race",
+        "value": "White",
+        "contribution_probability": 0.00043679902430163176
+      },
+      {
+        "feature": "capital-loss",
+        "value": "0",
+        "contribution_probability": 0.0
+      }
+    ]
+  },
+  {
+    "row_index": 17650,
+    "prediction": ">50K",
+    "probability_gt50k": 0.9843931996161593,
+    "reference_probability": 0.3026797813487771,
+    "contributions": [
+      {
+        "feature": "capital-loss",
+        "value": "1887",
+        "contribution_probability": 0.42367690981883915
+      },
+      {
+        "feature": "marital-status",
+        "value": "Married-civ-spouse",
+        "contribution_probability": 0.14599765120941613
+      },
+      {
+        "feature": "education-num",
+        "value": "13",
+        "contribution_probability": 0.08198327860104895
+      },
+      {
+        "feature": "relationship",
+        "value": "Husband",
+        "contribution_probability": 0.0773239351099871
+      },
+      {
+        "feature": "binary-age",
+        "value": "0",
+        "contribution_probability": -0.027794109259887945
+      },
+      {
+        "feature": "occupation",
+        "value": "Adm-clerical",
+        "contribution_probability": -0.027302414202564768
+      },
+      {
+        "feature": "capital-gain",
+        "value": "0",
+        "contribution_probability": -0.019547256376472238
+      },
+      {
+        "feature": "hours-per-week",
+        "value": "40",
+        "contribution_probability": 0.015163042284875684
+      },
+      {
+        "feature": "workclass",
+        "value": "Private",
+        "contribution_probability": 0.007028631581298514
+      },
+      {
+        "feature": "sex",
+        "value": "Male",
+        "contribution_probability": 0.0034482356445054846
+      },
+      {
+        "feature": "native-country",
+        "value": "United-States",
+        "contribution_probability": 0.0016293869017670632
+      },
+      {
+        "feature": "race",
+        "value": "White",
+        "contribution_probability": 0.00010612695456964638
+      }
+    ]
+  },
+  {
+    "row_index": 18542,
+    "prediction": ">50K",
+    "probability_gt50k": 0.9977206288149598,
+    "reference_probability": 0.3026797813487771,
+    "contributions": [
+      {
+        "feature": "capital-gain",
+        "value": "20051",
+        "contribution_probability": 0.524665031866549
+      },
+      {
+        "feature": "marital-status",
+        "value": "Married-civ-spouse",
+        "contribution_probability": 0.06283766393651224
+      },
+      {
+        "feature": "relationship",
+        "value": "Wife",
+        "contribution_probability": 0.05747166171628908
+      },
+      {
+        "feature": "occupation",
+        "value": "Prof-specialty",
+        "contribution_probability": 0.04123831407851068
+      },
+      {
+        "feature": "education-num",
+        "value": "9",
+        "contribution_probability": -0.03375033586400076
+      },
+      {
+        "feature": "native-country",
+        "value": "England",
+        "contribution_probability": 0.02832037151664595
+      },
+      {
+        "feature": "workclass",
+        "value": "Self-emp-inc",
+        "contribution_probability": 0.024188007001763316
+      },
+      {
+        "feature": "hours-per-week",
+        "value": "30",
+        "contribution_probability": -0.02096492679860106
+      },
+      {
+        "feature": "binary-age",
+        "value": "1",
+        "contribution_probability": 0.015295932231219231
+      },
+      {
+        "feature": "sex",
+        "value": "Female",
+        "contribution_probability": -0.004478903021928178
+      },
+      {
+        "feature": "race",
+        "value": "White",
+        "contribution_probability": 0.00021803080322369827
+      },
+      {
+        "feature": "capital-loss",
+        "value": "0",
+        "contribution_probability": 0.0
+      }
+    ]
+  },
+  {
+    "row_index": 30768,
+    "prediction": ">50K",
+    "probability_gt50k": 0.9897194071668239,
+    "reference_probability": 0.3026797813487771,
+    "contributions": [
+      {
+        "feature": "capital-loss",
+        "value": "1902",
+        "contribution_probability": 0.23500089263815624
+      },
+      {
+        "feature": "education-num",
+        "value": "14",
+        "contribution_probability": 0.1495706130502346
+      },
+      {
+        "feature": "marital-status",
+        "value": "Married-civ-spouse",
+        "contribution_probability": 0.09234302807680708
+      },
+      {
+        "feature": "occupation",
+        "value": "Exec-managerial",
+        "contribution_probability": 0.06812132053510846
+      },
+      {
+        "feature": "hours-per-week",
+        "value": "50",
+        "contribution_probability": 0.062096552764257074
+      },
+      {
+        "feature": "relationship",
+        "value": "Husband",
+        "contribution_probability": 0.046576573256932284
+      },
+      {
+        "feature": "binary-age",
+        "value": "1",
+        "contribution_probability": 0.028996475592799664
+      },
+      {
+        "feature": "capital-gain",
+        "value": "0",
+        "contribution_probability": -0.014426212528889319
+      },
+      {
+        "feature": "workclass",
+        "value": "Private",
+        "contribution_probability": 0.013499990464165479
+      },
+      {
+        "feature": "sex",
+        "value": "Male",
+        "contribution_probability": 0.0040650943414622135
+      },
+      {
+        "feature": "native-country",
+        "value": "United-States",
+        "contribution_probability": 0.0009430906237388375
+      },
+      {
+        "feature": "race",
+        "value": "White",
+        "contribution_probability": 0.0002522070032742074
+      }
+    ]
+  }
+]

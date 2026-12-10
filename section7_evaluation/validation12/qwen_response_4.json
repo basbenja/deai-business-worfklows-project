@@ -1,0 +1,29 @@
+{
+  "id": "chatcmpl-vt1eiwrr538k649dq02x8",
+  "object": "chat.completion",
+  "created": 1795707788,
+  "model": "qwen3-4b-instruct-2507-mlx",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "P(income >50K) is 32.21%, P(income <=50K) is 67.79%. The three largest feature contributions are: hours-per-week (\u221218.8 percentage points), which decreases P(>50K); marital-status (6.76 percentage points) and education-num (6.7 percentage points), both increasing P(>50K). These effects explain the model's prediction of <=50K, which may be wrong.",
+        "reasoning_content": "",
+        "tool_calls": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 627,
+    "completion_tokens": 108,
+    "total_tokens": 735,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "stats": {},
+  "system_fingerprint": "qwen3-4b-instruct-2507-mlx"
+}

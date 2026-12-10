@@ -1,0 +1,1 @@
+The model predicts income >50K with 58.55% probability, up from 30.45% in the reference. "Married-civ-spouse" increases P(income >50K) by 11.21 percentage points. "Prof-specialty" adds 9.12 percentage points. "Education-num=9" decreases P(income >50K) by 8.55 percentage points. These three effects explain the prediction, which may be wrong.

@@ -1,0 +1,29 @@
+{
+  "id": "chatcmpl-7i51222ufiwa5o9ikuvfg",
+  "object": "chat.completion",
+  "created": 1795707822,
+  "model": "qwen3-4b-instruct-2507-mlx",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "P(income >50K) is 85.32%, P(income <=50K) is 14.68%. The three largest contributions are: education-num (+14.02 percentage points), occupation (+12.66 percentage points), and marital-status (+8.08 percentage points). These features increase the probability of earning >50K relative to the reference. This explains a model prediction, which may be wrong.",
+        "reasoning_content": "",
+        "tool_calls": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 627,
+    "completion_tokens": 98,
+    "total_tokens": 725,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "stats": {},
+  "system_fingerprint": "qwen3-4b-instruct-2507-mlx"
+}

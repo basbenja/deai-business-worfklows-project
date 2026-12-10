@@ -1,0 +1,29 @@
+{
+  "id": "chatcmpl-1luh6zhqjojx3o1ieuntuk",
+  "object": "chat.completion",
+  "created": 1795708341,
+  "model": "qwen3-4b-instruct-2507-mlx",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "P(income >50K) is 51.5%, P(income <=50K) is 48.5%. The model predicts \">50K\". Three features boost the prediction: \"marital-status\" (Married-civ-spouse) increases P(>50K) by 10.9 percentage points; \"binary-age\" (value 1) adds 7.55 percentage points; \"relationship\" (Husband) contributes 4.95 percentage points. All three increase P(>50K) relative to the reference, explaining why the prediction favors >50K. This explains a model prediction, which may be wrong.",
+        "reasoning_content": "",
+        "tool_calls": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 414,
+    "completion_tokens": 145,
+    "total_tokens": 559,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "stats": {},
+  "system_fingerprint": "qwen3-4b-instruct-2507-mlx"
+}

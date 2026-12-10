@@ -1,0 +1,29 @@
+{
+  "id": "chatcmpl-6d6r4dn5libtcpqdzu77fd",
+  "object": "chat.completion",
+  "created": 1795707805,
+  "model": "qwen3-4b-instruct-2507-mlx",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "P(income >50K) is 58.07%, P(income <=50K) is 41.93%. The three largest feature contributions are: \"Marital-status\" (Married-civ-spouse) increasing P(>50K) by 10.56 percentage points, \"occupation\" (Prof-specialty) adding 8.02 percentage points, and \"relationship\" (Husband) adding 5.35 percentage points. These features boost the probability of earning >50K relative to the baseline. This explains a model prediction, which may be wrong.",
+        "reasoning_content": "",
+        "tool_calls": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 622,
+    "completion_tokens": 132,
+    "total_tokens": 754,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "stats": {},
+  "system_fingerprint": "qwen3-4b-instruct-2507-mlx"
+}

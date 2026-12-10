@@ -1,0 +1,29 @@
+{
+  "id": "chatcmpl-dpelyqhodyjqikiw5oaf3i",
+  "object": "chat.completion",
+  "created": 1795707904,
+  "model": "qwen3-4b-instruct-2507-mlx",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "P(income >50K) is 82.76%, P(income <=50K) is 17.24%. The model predicts \">50K\". Three features drive this: \"education-num\" increases P(>50K) by 20.95 percentage points; \"occupation\" adds 8.2 percentage points; \"binary-age\" contributes 7.06 percentage points. All three increase the probability of >50K relative to the reference. Even a negative contribution would be noted, but none are present here. This explains a model prediction, which may be wrong.",
+        "reasoning_content": "",
+        "tool_calls": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 414,
+    "completion_tokens": 132,
+    "total_tokens": 546,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "stats": {},
+  "system_fingerprint": "qwen3-4b-instruct-2507-mlx"
+}

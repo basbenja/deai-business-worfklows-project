@@ -1,0 +1,29 @@
+{
+  "id": "chatcmpl-9xpigo9hssll6hzy601cx",
+  "object": "chat.completion",
+  "created": 1795707862,
+  "model": "qwen3-4b-instruct-2507-mlx",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "P(income >50K) is 4.34%, P(income <=50K) is 95.66%. The model predicts <=50K. Three contributions affect the prediction: \"occupation\" as \"Handlers-cleaners\" decreases P(>50K) by 11.34 percentage points; \"native-country\" as \"Mexico\" decreases it by 8.45 percentage points; \"education-num\" at 9 decreases it by 4.78 percentage points. All three reduce the probability of earning >50K compared to the reference, shifting the prediction toward <=50K. This explains a model prediction, which may be wrong.",
+        "reasoning_content": "",
+        "tool_calls": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 413,
+    "completion_tokens": 146,
+    "total_tokens": 559,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "stats": {},
+  "system_fingerprint": "qwen3-4b-instruct-2507-mlx"
+}

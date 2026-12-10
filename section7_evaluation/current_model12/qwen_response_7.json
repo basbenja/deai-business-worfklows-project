@@ -1,0 +1,29 @@
+{
+  "id": "chatcmpl-bu4q88vmb85ascixpb9md",
+  "object": "chat.completion",
+  "created": 1796586790,
+  "model": "qwen3-4b-instruct-2507-mlx",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "The model predicts income >50K with 58.55% probability, up from 30.45% in the reference. \"Married-civ-spouse\" increases P(income >50K) by 11.21 percentage points. \"Prof-specialty\" adds 9.12 percentage points. \"Education-num=9\" decreases P(income >50K) by 8.55 percentage points. These three effects explain the prediction, which may be wrong.",
+        "reasoning_content": "",
+        "tool_calls": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 419,
+    "completion_tokens": 109,
+    "total_tokens": 528,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "stats": {},
+  "system_fingerprint": "qwen3-4b-instruct-2507-mlx"
+}

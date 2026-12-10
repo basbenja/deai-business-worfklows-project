@@ -1,0 +1,5 @@
+P(income >50K) is 98.97%, P(income <=50K) is 1.03%.  
+"capital-loss" adds 23.5 percentage points, increasing P(>50K).  
+"education-num" adds 14.96 percentage points, increasing P(>50K).  
+"marital-status" adds 9.23 percentage points, increasing P(>50K).  
+All three contributions boost the prediction of >50K relative to the reference. This explains a model prediction, which may be wrong.

@@ -1,0 +1,29 @@
+{
+  "id": "chatcmpl-5u6spekv0pus96wsgztbuk",
+  "object": "chat.completion",
+  "created": 1795707774,
+  "model": "qwen3-4b-instruct-2507-mlx",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "P(income >50K) is 0.49%, P(income <=50K) is 99.51%. The three largest negative contributions are capital-gain (-15.32 percentage points), education-num (-7.68 percentage points), and occupation (Farming-fishing) (-6.73 percentage points). These reduce the chance of earning >50K. The top positive contributions are marital-status (Married-civ-spouse, +1.11), binary-age (1, +0.85), and relationship (Husband, +0.79). This explains a model prediction, which may be wrong.",
+        "reasoning_content": "",
+        "tool_calls": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 628,
+    "completion_tokens": 142,
+    "total_tokens": 770,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "stats": {},
+  "system_fingerprint": "qwen3-4b-instruct-2507-mlx"
+}

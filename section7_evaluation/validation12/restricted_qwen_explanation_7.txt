@@ -1,0 +1,7 @@
+P(income >50K) is 58.07%, P(income <=50K) is 41.93%. The model predicts ">50K".  
+
+"Marital-status": Married-civ-spouse increases P(>50K) by 10.56 percentage points.  
+"education-num": value 9 decreases P(>50K) by 9.34 percentage points.  
+"occupation": Prof-specialty increases P(>50K) by 8.02 percentage points.  
+
+These three contributions explain the prediction shift from reference (30.27%) to 58.07%. The model may be wrong.

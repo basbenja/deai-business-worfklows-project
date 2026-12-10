@@ -1,0 +1,29 @@
+{
+  "id": "chatcmpl-mhcu67umwso87swelictb",
+  "object": "chat.completion",
+  "created": 1795708335,
+  "model": "qwen3-4b-instruct-2507-mlx",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "The model predicts income \u226450K with 70% probability, slightly lower than the reference 30.27% for >50K. P(income >50K) is 30.0%, P(income \u226450K) is 70.0%.  \n\n\"Transport-moving\" occupation decreases P(>50K) by 10.19 percentage points. \"Married-civ-spouse\" increases P(>50K) by 8.0 percentage points. Binary-age \"1\" increases P(>50K) by 4.76 percentage points.  \n\nThese three contributions explain the prediction, which may be wrong.",
+        "reasoning_content": "",
+        "tool_calls": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 417,
+    "completion_tokens": 147,
+    "total_tokens": 564,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "stats": {},
+  "system_fingerprint": "qwen3-4b-instruct-2507-mlx"
+}

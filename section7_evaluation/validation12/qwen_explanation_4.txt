@@ -1,0 +1,1 @@
+P(income >50K) is 32.21%, P(income <=50K) is 67.79%. The three largest feature contributions are: hours-per-week (−18.8 percentage points), which decreases P(>50K); marital-status (6.76 percentage points) and education-num (6.7 percentage points), both increasing P(>50K). These effects explain the model's prediction of <=50K, which may be wrong.

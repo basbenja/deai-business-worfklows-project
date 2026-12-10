@@ -1,0 +1,29 @@
+{
+  "id": "chatcmpl-zksql1a2wk0spk3tnytsu",
+  "object": "chat.completion",
+  "created": 1795707852,
+  "model": "qwen3-4b-instruct-2507-mlx",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "The model predicts income \u226450K with 99.64% probability. P(income >50K) is 0.36%, which is very low. The prediction is driven by three key contributions: \"Never-married\" reduces P(>50K) by 9.21 percentage points; \"Handlers-cleaners\" reduces it by 6.22 percentage points; and capital gain of 0 reduces it by 3.85 percentage points. All three decrease the chance of earning >50K compared to the baseline. This explains a model prediction, which may be wrong.",
+        "reasoning_content": "",
+        "tool_calls": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 418,
+    "completion_tokens": 130,
+    "total_tokens": 548,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "stats": {},
+  "system_fingerprint": "qwen3-4b-instruct-2507-mlx"
+}
