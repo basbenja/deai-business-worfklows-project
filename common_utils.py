@@ -1,6 +1,6 @@
 from collections import OrderedDict
 from aif360.metrics import ClassificationMetric
-from sklearn.metrics import accuracy_score, f1_score, roc_auc_score
+from sklearn.metrics import accuracy_score, f1_score, roc_auc_score, precision_score, recall_score
 
 def compute_metrics(
     dataset_true,
@@ -41,4 +41,6 @@ def evaluate(pipe, X_, y_):
         "accuracy": accuracy_score(y_, y_pred),
         "f1 (>50K)": f1_score(y_, y_pred),
         "roc_auc": roc_auc_score(y_, y_proba),
+        "precision (>50K)": precision_score(y_, y_pred),
+        "recall (>50K)": recall_score(y_, y_pred)
     }
